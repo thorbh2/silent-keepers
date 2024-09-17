@@ -7,3 +7,4 @@
 - 2024-09-15: fix nonce handling in mint
 - 2024-09-17: optimize tokenURI loop
 - 2024-09-17: add whitelist merkle verification
+- 2024-09-17: add security notes
