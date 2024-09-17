@@ -5,3 +5,4 @@
 - 2024-09-14: wire up wallet connect
 - 2024-09-15: fix royalty calculation
 - 2024-09-15: fix nonce handling in mint
+- 2024-09-17: optimize tokenURI loop
