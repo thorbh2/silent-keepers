@@ -8,3 +8,4 @@
 - 2024-09-17: optimize tokenURI loop
 - 2024-09-17: add whitelist merkle verification
 - 2024-09-17: add security notes
+- 2024-09-19: improve error handling in deploy script
