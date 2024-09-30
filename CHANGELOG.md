@@ -10,3 +10,4 @@
 - 2024-09-17: add security notes
 - 2024-09-19: improve error handling in deploy script
 - 2024-09-19: add opensea metadata fields
+- 2024-09-30: fix mint logic edge case
